@@ -1,0 +1,111 @@
+@charset "utf-8";
+
+.bannerpic {
+    width: 100;
+    height: auto;
+}
+.bannerpic {
+}
+.bodydiv section .bannercontainer {
+    background-image: url(images/banner.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+
+
+div section article {
+    align-content: center;
+    width: 70%;
+}
+.bannercontainer {
+    width: 100%;
+    background-image: url(dwslideshow/images/banner.jpg);
+    background-size: cover;
+    background-position: center;
+
+}
+section .bannercontainer p {
+    text-align: center;
+    color: #EFEFF0;
+    font-family: "Saira", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 85px;
+  }
+
+.bodydiv {
+    margin-left: 15%;
+    width: 70%;
+    background-color: #7D8570;
+    background-size: cover;
+    background-image: inherit;
+}
+.bodydiv section .bannercontainer {
+    background-image: images/banner
+.jpg;
+}
+section .bannercontainer .bannerpic {
+    width: 100%;
+    height: auto;
+
+}
+.slideshow {
+
+
+}
+.bodydiv section .slideshowbox {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.mainbody {
+    background-color: #272727;
+}
+section article p {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.bodydiv section .slideshow {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+section .slideshow #carouselExampleIndicators1 {
+    width: 90%;
+}
+
+
+.mainbody footer {
+    text-align: center;
+    color: #EFEFF0;
+}
+.fengshui {
+    text-align: center;
+    font-size: 36px;
+    font-weight: 600;
+}
+.youtube {
+    width: 70%;
+    margin-left: auto;
+    margin-right: auto;
+    float: none;
+}
+.movie {
+
+}
+.moviemx-auto {
+
+
+}
+.videoelement {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100;
+}
+.slideshowbox {
+}
